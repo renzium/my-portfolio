@@ -167,7 +167,7 @@ interface Props {
             React Native continues to be the go-to framework for cross-platform mobile development. With proper architecture, testing, and performance optimization, you can build apps that users love while maintaining development efficiency.
           </p>
           <p>
-            If you're interested in seeing my React Native projects in action, check out the portfolio works section for live demonstrations of the Paka and SQE applications.
+            If you're interested in seeing my React Native projects in action, see the case studies in the Works section of this site.
           </p>
         </section>
       </div>

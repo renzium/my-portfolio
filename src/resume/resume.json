@@ -1,0 +1,98 @@
+{
+  "id": "resume",
+  "name": "Software Engineer - React, React Native & Node.js",
+  "personalInfo": {
+    "fullName": "Lawrence Ughonu",
+    "location": "Lagos, Nigeria (Remote)",
+    "email": "lawrenceughonu@gmail.com",
+    "website": "https://lawrence-ughonu.vercel.app",
+    "linkedin": "linkedin.com/in/lawrence-ughonu",
+    "github": "github.com/renzium"
+  },
+  "summary": "Software engineer with 6+ years building web and mobile products in React, Next.js, React Native and TypeScript, with Node.js and Python on the backend. I own features end to end, from Figma and interaction design through state management, API integration, testing and deployment. I have shipped cross-platform mobile apps, logistics and document-processing tools, and AI-powered features for remote teams in the US and Europe.",
+  "technicalSkills": [
+    {
+      "category": "Frontend",
+      "skills": "React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Styled Components, Responsive & Accessible UI"
+    },
+    {
+      "category": "Mobile",
+      "skills": "React Native, Expo (managed & development builds), iOS & Android, Native Modules, Push Notifications, Maps"
+    },
+    {
+      "category": "Backend & Data",
+      "skills": "Node.js, Express, NestJS, Python, FastAPI, REST, GraphQL, WebSockets, PostgreSQL, Prisma, Supabase, Firebase"
+    },
+    {
+      "category": "Cloud & Tooling",
+      "skills": "AWS Lambda / SAM, Vercel, GitHub Actions CI, Git, Jest, React Testing Library, Node test runner"
+    },
+    {
+      "category": "AI",
+      "skills": "Claude & OpenAI APIs, Structured Outputs, Speech-to-Text / Text-to-Speech, AI-assisted development (Claude Code, Cursor)"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Full Stack / Mobile Engineer",
+      "company": "SQE Holdings LLC",
+      "location": "Remote (United States)",
+      "startDate": "January 2023",
+      "endDate": "Present",
+      "achievements": [
+        "Building SQE's cross-platform mobile app in React Native and TypeScript, covering the wallet, real-time messaging over WebSockets, organization management, contacts, digital assets and QR-code scanning.",
+        "Created reusable UI components and screen patterns with clear loading, empty and error states, so new modules share a consistent look and behavior.",
+        "Integrated native modules and tuned rendering for smooth performance on lower-end devices.",
+        "Working with design and product to turn Figma designs into responsive, accessible screens. The app is in final testing ahead of its store release."
+      ]
+    },
+    {
+      "title": "Full Stack Engineer - Contract",
+      "company": "NYXIDIOM",
+      "location": "Remote (Spain)",
+      "startDate": "May 2025",
+      "endDate": "December 2025",
+      "achievements": [
+        "Delivered features for the Paka delivery app in React Native, Expo and TypeScript: Supabase authentication, Stripe payments, push notifications and Google Maps.",
+        "Fixed iOS memory-management and keyboard-handling issues that were degrading sign-up and checkout.",
+        "Built an invoice validation service in Python, deployed on AWS Lambda, that parses carrier invoices (PDF and Excel) and checks the charges against agreed rate cards."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company": "Digifigs",
+      "location": "Ibadan, Nigeria",
+      "startDate": "November 2020",
+      "endDate": "December 2022",
+      "achievements": [
+        "Rebuilt the company website and client-facing interfaces in React and Styled Components, using the brand's typography, colors and assets."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "VoiceFlow - AI Voice Assistant",
+      "technologies": "React Native, Expo, TypeScript, Node.js, Express, Claude API",
+      "description": "Voice-first list assistant. On-device speech recognition and text-to-speech, with Claude (structured outputs) on a Node backend that handles validation and rate limiting. Driven by a pure, unit-tested state machine, with barge-in and protection against race conditions, and checked in CI. github.com/renzium/voiceflow"
+    },
+    {
+      "name": "Kingsword Church Manager",
+      "technologies": "Next.js, React, TypeScript, Tailwind CSS, Google Sheets API",
+      "description": "Mobile-first web app for church ushers and leaders: Sunday attendance, member records, birthdays and PDF reports. Uses Google Sheets as the backend so staff keep their existing workflow. kingsword-church-manager.vercel.app"
+    },
+    {
+      "name": "Parallax Scroll Experience",
+      "technologies": "Next.js, React, TypeScript, Tailwind CSS",
+      "description": "Interactive scroll story with layered parallax motion, tuned for smooth performance. parallax-carousel-demo.vercel.app"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Electrical and Electronic Engineering",
+      "institution": "University of Ibadan",
+      "startYear": "2018",
+      "endYear": "2025",
+      "location": "Nigeria"
+    }
+  ]
+}

@@ -74,8 +74,8 @@ export default function Hero() {
 
         {/* Sub text */}
         <p className="hero-item delay-5 mt-6 max-w-md text-base text-muted-foreground leading-relaxed">
-          Building distributed systems, fintech infrastructure, and AI-powered platforms
-          across Lagos and globally. 6+ years shipping production-grade software.
+          I build mobile apps, web platforms and AI-powered features with React,
+          React Native, TypeScript and Node.js. 6+ years shipping software for remote teams.
         </p>
 
         {/* CTAs */}
@@ -88,7 +88,7 @@ export default function Hero() {
             <ArrowUpRight size={12} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
           <Link
-            to="/cvs/amazon-sde-canada-new"
+            to="/resume"
             className="group inline-flex items-center gap-2 rounded-xl border border-border/60 px-5 py-3 text-xs font-medium text-foreground hover:border-[--emerald] hover:text-[--emerald] transition-all duration-300"
           >
             Download Resume
@@ -100,7 +100,7 @@ export default function Hero() {
         <div className="hero-item delay-7 mt-14 flex items-center gap-6 text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
           <span>Lagos, Nigeria</span>
           <span className="h-px w-8 bg-border" />
-          <span>renzium.com</span>
+          <span>github.com/renzium</span>
           <span className="h-px w-8 bg-border" />
           <span>Open to remote</span>
         </div>

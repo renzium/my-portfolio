@@ -26,7 +26,7 @@
             "heading": "I'm Lawrence Ughonu",
             "subtitle": "React Native & Full-Stack Engineer",
             "description": "Building intelligent mobile and web applications with AI integration",
-            "text": "I transform complex ideas into elegant, scalable solutions. With expertise in React Native, TypeScript, and Python, I create apps that millions of users love."
+            "text": "I transform complex ideas into elegant, scalable solutions. With expertise in React Native, TypeScript, and Python, I build apps that are fast, accessible and easy to use."
         },
         "tech_stack": {
             "title": "Tech Stack",
@@ -87,7 +87,7 @@
                 "title": "Invoice Validator System - NYXIDIOM",
                 "year": "2024",
                 "topic": "Python • FastAPI • AWS Lambda • Document Intelligence",
-                "text": "Created an intelligent document processing system for logistics invoice validation as part of NYXIDIOM's backend solutions. Supports multiple companies (MRW, Schenker, Sertrans, TXT) with automated PDF and Excel processing using Python and FastAPI. Deployed on AWS Lambda with batch processing capabilities and achieved 48% validation accuracy. Demonstrates expertise in document intelligence, API development, and cloud infrastructure."
+                "text": "Created an intelligent document processing system for logistics invoice validation as part of NYXIDIOM's backend solutions. Parses carrier invoices (PDF and Excel) with Python and checks every charge against agreed rate cards. Deployed on AWS Lambda with batch processing. Demonstrates expertise in document intelligence, API development, and cloud infrastructure."
             },
             {
                 "image": "swiftbranding",

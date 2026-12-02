@@ -1,37 +1,7 @@
 import { useRef, useState, useEffect, useCallback } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
-
-const works = [
-  {
-    id: "nyxidiom",
-    title: "Nyxidiom Streamlined Core",
-    tag: "Full-Stack · Distributed Architecture",
-    year: "2025",
-    desc: "Architected high-throughput cloud infrastructure and unified state orchestration mechanisms to deploy low-latency web applications into production.",
-  },
-  {
-    id: "sqe-holding",
-    title: "SQE Holding Payment Orchestration Engine",
-    tag: "Payments Systems · Backend",
-    year: "2024",
-    desc: "Built a multi-gateway payment orchestration system with bulletproof transactional consistency, sustaining high-concurrency write loads across secure financial domains.",
-  },
-  {
-    id: "ai-extraction",
-    title: "AI-Powered Invoice Extraction Pipeline",
-    tag: "AI Systems · Backend Automation",
-    year: "2025",
-    desc: "Engineered an asynchronous document extraction pipeline using LLM-based parsing to automate structured data capture from thousands of invoices weekly.",
-  },
-  {
-    id: "aquaculture",
-    title: "AquaSense IoT Node",
-    tag: "IoT · Embedded Firmware Integration",
-    year: "2024",
-    desc: "Designed an automated, IoT-enabled environmental monitoring node utilizing an ESP32 edge node and real-time Firebase syncing.",
-  },
-];
+import { works } from "../data/works.js";
 
 export default function FeaturedWorks() {
   const [active, setActive] = useState(0);
@@ -86,10 +56,10 @@ export default function FeaturedWorks() {
         <div className="works-item mb-14 flex items-end justify-between">
           <div>
             <div className="mb-3 text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-              01 — Selected Systems Work
+              01 — Selected Work
             </div>
             <h2 className="text-4xl font-medium tracking-tight md:text-5xl text-foreground">
-              Engineering Case Studies.
+              Projects & Case Studies.
             </h2>
           </div>
           <div className="hidden text-xs text-muted-foreground md:block tabular-nums">
@@ -120,7 +90,7 @@ export default function FeaturedWorks() {
                       to={`/works/${w.id}`}
                       className="group inline-flex items-center gap-2 text-sm text-foreground hover:text-[--emerald] transition-colors"
                     >
-                      View system breakdown
+                      Read the case study
                       <ArrowUpRight size={14} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </Link>
                     <span className="text-xs text-muted-foreground">{w.year}</span>
