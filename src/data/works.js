@@ -229,59 +229,7 @@ export const clearMembersCache = () => {
   membersCache = null; // called after any member write
 };`,
   },
-  {
-    id: "aquasense",
-    title: "AquaSense IoT Node",
-    tag: "Academic · Embedded + Web",
-    year: "2024",
-    desc: "An ESP32-based node that monitors water conditions for fish farming, acts on its own readings, and syncs to a web dashboard through Firebase.",
-    subtitle: "Low-cost environmental monitoring and control for aquaculture, built as a final-year engineering project.",
-    role: "Firmware & dashboard engineer",
-    duration: "Final-year project, B.Sc. Electrical & Electronic Engineering",
-    tags: ["C++", "ESP32", "Firebase Realtime Database", "React", "Embedded Systems"],
-    facts: [
-      { label: "Hardware", value: "ESP32", desc: "Low-cost microcontroller with Wi-Fi" },
-      { label: "Sync", value: "Firebase RTDB", desc: "Live readings on a web dashboard" },
-      { label: "Safety", value: "Edge-first", desc: "Relays act locally, even offline" },
-    ],
-    challenge:
-      "Fish ponds need water conditions kept within safe limits, but industrial controllers are expensive. The goal was a cheap node that monitors conditions, reacts on its own and reports to a dashboard without depending on a constant connection.",
-    topology: [
-      "Edge: an ESP32 reads the sensors on a non-blocking loop, with a rolling-average filter to smooth noisy readings.",
-      "Control: safety thresholds trigger relays locally first, and the cloud is only informed afterwards.",
-      "Sync: changes stream to Firebase Realtime Database.",
-      "Dashboard: a React web view of live readings, with manual overrides.",
-    ],
-    tradeoffs: [
-      {
-        decision: "Cooperative loop vs RTOS tasks",
-        reason:
-          "With only a few sensors, a simple non-blocking loop was easier to reason about than separate RTOS tasks and the locking they need.",
-      },
-      {
-        decision: "Firebase vs an MQTT broker",
-        reason:
-          "MQTT is the IoT standard, but Firebase gave the dashboard live sync and offline caching with no broker to run.",
-      },
-    ],
-    snippetNote: "Simplified from the project firmware.",
-    codeSnippet: `// Non-blocking sensor polling with a local safety cut-off
-void loop() {
-  unsigned long now = millis();
-
-  if (now - lastSensorRead >= SENSOR_INTERVAL) {
-    lastSensorRead = now;
-    float ph = readFilteredPH();
-
-    // Act locally first; cloud sync is secondary
-    if (ph < CRITICAL_LOW_PH || ph > CRITICAL_HIGH_PH) {
-      triggerEmergencyRelay();
-    }
-  }
-
-  handleDatabaseStreaming();
-}`,
-  },
+  // Final-year project (automated fish feeder): to be added once details are confirmed.
 ];
 
 export const worksById = Object.fromEntries(works.map((w) => [w.id, w]));
